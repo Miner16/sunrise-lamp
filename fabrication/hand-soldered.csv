@@ -1,0 +1,12 @@
+Reference,Part,Quantity,Note
+J1,PJ-102BH,1,"24 V jack, 5.5 x 2.5 mm, centre plus"
+F1,39215000000,1,"5 A fuse"
+C1,UHE1H221MPD,1,"220 uF 50 V"
+C2,EEU-FR1V471,1,"470 uF 35 V"
+J3,ED10563-ND (DigiKey),1,"terminal for the air sensor"
+J9,OSTTC022162,1,"terminal for the window motor"
+J5,NRSE104F3950B1F,1,"thermistor glued to the lamp plate, 10 kohm at 25 C"
+J7,USR-ES1 (W5500),1,"Ethernet module; WIZ850io has the same pins"
+J6,push button,1,"any normally open button, two wires"
+J11-J20,BXEB-L0280Z-50E1000-C-B3,10,"LED strips, two wires each"
+J8,none,0,"place for an SMA antenna socket, left empty"
